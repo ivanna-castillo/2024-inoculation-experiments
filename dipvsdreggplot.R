@@ -20,6 +20,7 @@ plot3 <- dipvsdre %>%
   stat_summary(geom = "point", position = "dodge") + #geom point plots every single data point
   stat_summary(geom = "line", position = "dodge") + #stat_summary adds a layer with a summary statistic of the data, not the raw data
   stat_summary(geom = "errorbar", position = "dodge") +
-  labs(x = "DPI", y = "% Chlorosis", title = "Dipping vs. Drenching the Roots", color = "")
+  labs(x = "DPI", y = "% Chlorosis", title = "Dipping vs. Drenching the Roots", color = "") +
+  ylim(0, 100)
 
 print(plot3)
